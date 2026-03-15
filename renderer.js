@@ -1,5 +1,5 @@
-// 等待 Cordova 设备就绪
-document.addEventListener('deviceready', init, false);
+// 页面加载完成后初始化
+document.addEventListener('DOMContentLoaded', init);
 
 // DOM 元素
 const templateListDiv = document.getElementById('template-list');
@@ -323,7 +323,7 @@ function stopAnimation() {
   }
 }
 
-// ==================== 导出 GIF（仅保存到文件夹，使用 File 插件） ====================
+// ==================== 导出 GIF（浏览器下载） ====================
 async function exportGIF() {
   if (!selectedTemplate) {
     alert('请先选择一个模板');
@@ -388,35 +388,20 @@ async function exportGIF() {
   }
 
   gif.on('finished', (blob) => {
-    // 直接调用备选保存方案，将文件保存到应用的外部存储目录
-    fallbackSave(blob);
+    // 创建下载链接
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'kards_emote_' + Date.now() + '.gif';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
+
+    alert('GIF 已生成，请查看下载文件夹。');
   });
 
   gif.render();
-}
-
-// 保存到文件夹：使用 File 插件保存到外部存储（externalDataDirectory）
-function fallbackSave(blob) {
-  window.resolveLocalFileSystemURL(cordova.file.externalDataDirectory, function (dir) {
-    const fileName = 'kards_emote_' + Date.now() + '.gif';
-    dir.getFile(fileName, { create: true }, function (fileEntry) {
-      fileEntry.createWriter(function (fileWriter) {
-        fileWriter.onwriteend = function () {
-          alert('GIF 已保存至：' + fileEntry.nativeURL);
-        };
-        fileWriter.onerror = function (e) {
-          alert('写入失败：' + e.toString());
-        };
-        fileWriter.write(blob);
-      }, function (err) {
-        alert('获取 FileWriter 失败：' + err.message);
-      });
-    }, function (err) {
-      alert('创建文件失败：' + err.message);
-    });
-  }, function (err) {
-    alert('访问存储目录失败：' + err.message);
-  });
 }
 
 // 事件监听
@@ -452,5 +437,3 @@ exportBtn.addEventListener('click', exportGIF);
 
 // 初始化显示
 updateOffsetDisplay();
-
-// init 会在 deviceready 时调用
