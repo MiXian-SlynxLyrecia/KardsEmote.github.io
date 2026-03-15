@@ -1,0 +1,135 @@
+[
+  {
+    "Name": "通用上方气泡",
+    "ImagePath": "Emote_Special.png",
+    "TextRect": {
+      "X": 30,
+      "Y": 20,
+      "Width": 200,
+      "Height": 100
+    },
+    "Direction": "Top"
+  },
+  {
+    "Name": "通用下方气泡",
+    "ImagePath": "new_emote_base_1-01.png",
+    "TextRect": {
+      "X": 40,
+      "Y": 150,
+      "Width": 180,
+      "Height": 80
+    },
+    "Direction": "Bottom"
+  },
+  {
+    "Name": "德国上方气泡",
+    "ImagePath": "T_Typerwriter_german_1_flipped.png",
+    "TextRect": {
+      "X": 30,
+      "Y": 20,
+      "Width": 200,
+      "Height": 100
+    },
+    "Direction": "Top"
+  },
+  {
+    "Name": "德国下方气泡",
+    "ImagePath": "T_Typerwriter_german_1.png",
+    "TextRect": {
+      "X": 30,
+      "Y": 20,
+      "Width": 200,
+      "Height": 100
+    },
+    "Direction": "Bottom"
+  },
+    {
+    "Name": "英国上方气泡",
+    "ImagePath": "T_Typerwriter_britain_1_flipped.png",
+    "TextRect": {
+      "X": 30,
+      "Y": 20,
+      "Width": 200,
+      "Height": 100
+    },
+    "Direction": "Top"
+  },
+  {
+    "Name": "英国下方气泡",
+    "ImagePath": "T_Typerwriter_britain_1.png",
+    "TextRect": {
+      "X": 30,
+      "Y": 20,
+      "Width": 200,
+      "Height": 100
+    },
+    "Direction": "Bottom"
+  },
+  {
+    "Name": "日本上方气泡",
+    "ImagePath": "T_Typerwriter_JPN_1_flipped.png",
+    "TextRect": {
+      "X": 30,
+      "Y": 20,
+      "Width": 200,
+      "Height": 100
+    },
+    "Direction": "Top"
+  },
+  {
+    "Name": "日本下方气泡",
+    "ImagePath": "T_Typerwriter_JPN_1.png",
+    "TextRect": {
+      "X": 30,
+      "Y": 20,
+      "Width": 200,
+      "Height": 100
+    },
+    "Direction": "Bottom"
+  },
+  {
+    "Name": "美国上方气泡",
+    "ImagePath": "T_Typerwriter_USA_1_flipped.png",
+    "TextRect": {
+      "X": 30,
+      "Y": 20,
+      "Width": 200,
+      "Height": 100
+    },
+    "Direction": "Top"
+  },
+  {
+    "Name": "美国下方气泡",
+    "ImagePath": "T_Typerwriter_USA_1.png",
+    "TextRect": {
+      "X": 30,
+      "Y": 20,
+      "Width": 200,
+      "Height": 100
+    },
+    "Direction": "Bottom"
+  },
+  {
+    "Name": "苏联上方气泡",
+    "ImagePath": "T_Typerwriter_Soviet_1_flipped.png",
+    "TextRect": {
+      "X": 30,
+      "Y": 20,
+      "Width": 200,
+      "Height": 100
+    },
+    "Direction": "Top"
+  },
+  {
+    "Name": "苏联下方气泡",
+    "ImagePath": "T_Typerwriter_Soviet_1.png",
+    "TextRect": {
+      "X": 30,
+      "Y": 20,
+      "Width": 200,
+      "Height": 100
+    },
+    "Direction": "Bottom"
+  }
+
+]
